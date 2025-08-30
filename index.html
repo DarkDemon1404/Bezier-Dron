@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Prototipo - Curvas de Bézier (Dron)</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- p5.js CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.6.0/p5.min.js"></script>
+  <script src="sketch.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Simulación: Trayectorias suaves para drones (Curvas de Bézier)</h1>
+    <p>Arrastra los puntos de control o el obstáculo. Usa los deslizadores para mover el punto sobre cada curva.</p>
+  </header>
+
+  <main>
+    <div id="canvas-container"></div>
+
+    <div class="controls">
+      <div class="control-row">
+        <label for="tCubic">t (Cúbica): <span id="tCubicVal">0.00</span></label>
+        <input id="tCubic" type="range" min="0" max="1" step="0.01" value="0">
+      </div>
+      <div class="control-row">
+        <label for="tQuad">t (Cuadrática): <span id="tQuadVal">0.00</span></label>
+        <input id="tQuad" type="range" min="0" max="1" step="0.01" value="0">
+      </div>
+      <div class="control-row small">
+        <label><input id="showCubic" type="checkbox" checked> Mostrar curva cúbica</label>
+        <label><input id="showQuad" type="checkbox" checked> Mostrar curva cuadrática</label>
+        <label><input id="showGrid" type="checkbox" checked> Mostrar plano</label>
+      </div>
+    </div>
+
+    <footer>
+      <small>Proyecto demo - Curvas de Bézier. Puedes duplicar o descargar este proyecto.</small>
+    </footer>
+  </main>
+</body>
+</html>
